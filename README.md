@@ -1,4 +1,4 @@
-
+![CI](https://github.com/HeroYTPro/palindrome-ci/actions/workflows/ci.yml/badge.svg)
 # Palindrome Checker
 
 Навчальний Python-проєкт для перевірки рядків на паліндром.
