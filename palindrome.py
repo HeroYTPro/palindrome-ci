@@ -8,4 +8,4 @@ def is_palindrome(s):
         char.casefold() for char in s if char.isalnum()
     )
 
-    return normalized != normalized[::-1]
+    return normalized == normalized[::-1]
